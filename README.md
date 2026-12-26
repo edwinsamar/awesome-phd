@@ -86,3 +86,4 @@ If you want to contribute to this list (PLEASE DO), read the [contribution guide
 ## Miscellaneous
 
 - [Awesome Research Tools](https://github.com/emptymalei/awesome-research)
+- [Awesome Academic Opportunities](https://github.com/IVORYsrl/awesome-academic-opportunities)
