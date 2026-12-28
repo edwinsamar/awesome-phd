@@ -78,6 +78,7 @@ If you want to contribute to this list (PLEASE DO), read the [contribution guide
 - [Scientific Python Lectures](https://github.com/jrjohansson/scientific-python-lectures)
 - [Phraseological assistant](https://www.phrasebank.manchester.ac.uk/)
 - [CiteMe](https://citeme.app/) - Free academic citation generator.
+- [LabBench Index](https://labbench-index.vercel.app) - Free directory of STEM research writing, literature, LaTeX, and developer AI/MCP tools, with comparison pages.
 
 ### Research career (After PhD life)
 
