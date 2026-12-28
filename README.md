@@ -78,6 +78,7 @@ If you want to contribute to this list (PLEASE DO), read the [contribution guide
 - [Scientific Python Lectures](https://github.com/jrjohansson/scientific-python-lectures)
 - [Phraseological assistant](https://www.phrasebank.manchester.ac.uk/)
 - [CiteMe](https://citeme.app/) - Free academic citation generator.
+- [VerifyCites](https://verifycites.com) - Free citation checker that verifies references actually exist (catches fabricated/AI-generated citations; 85% detection, 21% false positives on a third-party benchmark, stated openly). Also covers legal citations and BIA precedent decisions, volumes 1-30 full text.
 
 ### Research career (After PhD life)
 
